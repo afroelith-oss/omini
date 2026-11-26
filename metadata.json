@@ -1,0 +1,6 @@
+{
+  "name": "OMNI DOMINUS",
+  "description": "Multimodal AI Biomedical Intelligence, Physiological Signal Acquisition & Pathogen Evidence Platform.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

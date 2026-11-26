@@ -1,0 +1,1374 @@
+# **OMNI DOMINUS — PROJECTO DE INTELIGÊNCIA BIOMÉDICA GLOBAL**
+
+
+
+Visão de investigação PhD
+
+HealthTech · AI · IoT · BioSensors
+
+Arquitectura Premium
+
+
+
+**Objectivo: desenvolver uma das plataformas mais avançadas do mundo para triagem inteligente, monitorização contínua e apoio à deteção precoce de condições de saúde, utilizando smartphones, sensores biomédicos, câmaras, dispositivos IoT, inteligência artificial e investigação científica.**
+
+A proposta é elevar o conceito original do Syncrometer para uma plataforma de investigação biomédica multimodal, sem ficar limitada à medição de resistência eléctrica da pele.
+
+A ambição é muito maior: criar um sistema capaz de recolher sinais fisiológicos, identificar padrões suspeitos, cruzar diferentes indicadores e recomendar exames confirmatórios quando necessário.
+
+Há, contudo, uma decisão científica essencial: **não existe actualmente um sensor universal capaz de detectar todos os vírus, parasitas, bactérias, toxinas e doenças através do telemóvel ou de frequências corporais.** Um sistema que prometa isso sem validação não seria cientificamente defensável.
+
+A nossa estratégia será desenvolver uma plataforma que tenha capacidade de investigar diferentes doenças através de métodos distintos, cada um com sensores, biomarcadores, modelos e validação próprios.
+
+## **1. A nova visão: Omni Dominus**
+
+[รู้จัก PocDoc แล็บตรวจเลือดฉบับพกพาที่เปลี่ยนสมาร์ทโฟนให้กลายเป็นเครื่องตรวจโรคหัวใจ-เบาหวาน | Techsauce](https://images.openai.com/static-rsc-4/VVOPB3gAN1kaQMfnpWWhMV0ZNIRGWh50ohr6NNuDMfJzUyDzvwzidvAjN-ZuwXP1AuJUjpe2zpi_SNHfn-ELBznrkJkf-l8PV20QyEByVvFHh62-VQ340AqdPDvC7gFc70bXKlwqN9Stnqwq5BeNRf-HEUEEf2IA4A6jubf7WgA?purpose=inline)
+
+[techsauce.co](https://techsauce.co/healthtech/pocdoc-healthspan-siam-paragon-launch-march-2026?utm_source=chatgpt.com)
+
+**Nome:** OMNI DOMINUS
+
+**Designação técnica:** Multimodal AI Health Intelligence & Early Detection Platform.
+
+**Categoria:** Artificial Intelligence · Digital Health · Biomedical Engineering · IoT · Biosensing.
+
+O sistema terá seis grandes objectivos:
+
+1. **Triagem inteligente:** identificar sinais que justifiquem avaliação médica.
+2. **Monitorização:** acompanhar alterações fisiológicas ao longo do tempo.
+3. **Detecção de padrões:** identificar combinações de indicadores associados a determinadas condições.
+4. **Análise laboratorial:** integrar resultados de testes biológicos e dispositivos especializados.
+5. **Previsão de risco:** estimar probabilidades de risco com modelos cientificamente validados.
+6. **Apoio à decisão:** recomendar exames, acompanhamento ou avaliação profissional.
+
+A diferença relativamente ao Syncrometer original será fundamental: em vez de interpretar alterações inespecíficas da resistência da pele como prova da presença de agentes patogénicos, o Omni Dominus utilizará evidência mensurável e métodos de diagnóstico apropriados para cada condição.
+
+## **2. Arquitectura de inteligência biomédica**
+
+# **OMNI DOMINUS**
+
+GLOBAL HEALTH INTELLIGENCE ENGINE
+
+**SMARTPHONE**
+
+Câmara, microfone, PPG, movimento
+
+**WEARABLES**
+
+ECG, SpO₂, temperatura, actividade
+
+**IOT SENSORS**
+
+Sensores fisiológicos e ambientais
+
+**BIOSENSORS**
+
+Biomarcadores e testes específicos
+
+**LABORATÓRIO**
+
+Análises clínicas e microscopia
+
+**HEALTH DATA**
+
+Histórico, exames e sinais vitais
+
+**BIOMEDICAL DATA FUSION ENGINE**
+
+Normalização · Qualidade · Sincronização · Contexto
+
+**OMNI AI ENGINE**
+
+Machine Learning · Deep Learning · Multimodal AI · Explainable AI
+
+Triagem de risco
+
+Monitorização
+
+Análise de padrões
+
+Recomendação de exames
+
+## **3. Pesquisa de GitHub: projectos que podem constituir a base tecnológica**
+
+A investigação deve privilegiar repositórios que disponibilizem código, dados, modelos, documentação e licenças verificáveis. Não basta encontrar aplicações com nomes impressionantes: precisamos de componentes reutilizáveis e evidência de funcionamento.
+
+Identifiquei projectos particularmente interessantes em seis áreas.
+
+### **3.1. Sensores de telemóvel e fotopletismografia**
+
+[Smartphone camera‐based photoplethysmography (PPG) measurements of the... | Download Scientific Diagram](https://images.openai.com/static-rsc-4/vQPSIZ75Q1KYlWb9CMfJ-6vxPlCiqodiCu4Fc2E9rbYgb8nVsAL4SuJifW-2-6Or9SbLgY4CBuV7vFp_KcPT0mjBTksKBYlMBlYJ5klp5iPciUq681m7K3DJUwBnl5ZQXL9kVDi5O5HTI6lZ9539zjTvXaZx3KE8sNQ6S_3sM0o?purpose=inline)
+
+**1. Heartthrum**
+
+Código disponível
+
+Medição de pulso através da câmara do iPhone.
+
+[GitHub — Heartthrum](https://github.com/dyslexics/heartthrum?utm_source=chatgpt.com)
+
+Inclui processamento de sinais PPG, filtragem, detecção de batimentos e histórico. É uma excelente referência para o módulo de aquisição por câmara.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[주식회사 뉴워트, 생체신호 기반 연구 및 교육 위한 ‘VitalTrack–PPG&Motion’ 보드 출시](https://images.openai.com/static-rsc-4/B0nnlMoT9I8UfsPyHSXxIgn62pEt9fKZucFKdVBB5Bes9zvgIxO1u14mKlFbipsBoKMtgEUt4Fz9Y6GNMNIJSATCkYMrdkJ99CQWAmMeAUw9ODL0THmCsyJQBMPls_a2oAvWmfppbbUawrw8BaCNJo7v-zkYQ6bsdU1iOQ7Nvb8?purpose=inline)
+
+**2. VitalWave**
+
+Plataforma integrada
+
+Wearable, firmware, aplicação e cloud.
+
+[GitHub — VitalWave](https://github.com/jadechngzw/VitalWaveV2?utm_source=chatgpt.com)
+
+Excelente referência para recolha de sinais PPG, acelerómetro, giroscópio, Bluetooth e processamento de dados fisiológicos.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[Monitor your heart rate with Apple Watch - Apple Support](https://images.openai.com/static-rsc-4/_rbR2O4IjCgg7rLDQFFo13SfDvyZsirliwC_0lYF7VJIy_AGbL4uVibAtEL7tJnhqaCDbawHK5hYnNL9SJxBjrOWFDXU-w_yGBOTLHpw1QcpqqkE1Bq5GWim94DUuNj16A1HQrMsGzVqfDpH5Zbo9C3ImxHw7Bx9AhqNFCzyUjs?purpose=inline)
+
+**3. OpenCadence**
+
+Pipeline de dados
+
+Integração de dados de wearables.
+
+[GitHub — OpenCadence](https://github.com/l22-io/opencadence?utm_source=chatgpt.com)
+
+Integra Apple HealthKit, Android Health Connect, API e exportação FHIR R4. É uma boa base para centralizar dados de dispositivos diferentes.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+### **3.2. Inteligência artificial para análise de imagens**
+
+[DermaScanAI an explainable hybrid deep learning framework for automated skin lesion classification using dual attention and metadata fusion | Scientific Reports](https://images.openai.com/static-rsc-4/ri0UKzwRNc8wwM19fWsVnqiiziWqM-7DW3Ra1tee_ykUq-S6HAD45hURK4nrHdmHQt9tFThSXrXCeFZuQRZKlgpe7LgyJj_UX6ZeEinGOX2BLew0VIB9vtCRU-lJTuRh0ofB4f-PAb9uQOFtuykoip1weShQ9brbZZBWrw0DqDw?purpose=inline)
+
+**4. DermaScan**
+
+IA local
+
+EfficientNet-B0, HAM10000 e Grad-CAM.
+
+[GitHub — DermaScan](https://github.com/oTerminal/DermaScan?utm_source=chatgpt.com)
+
+Referência para classificação de imagens dermatológicas, explicabilidade e inferência local.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[AI Medical Technology: New Swedish clinical study published in the British Journal of Dermatology demonstrates superiority of AI-algorithm guided melanoma diagnosis](https://images.openai.com/static-rsc-4/h9AX1vRPjoPIR0_SiIXHeUnrqJDOOZVsgbP_GB2UcqYXIfIhFG77_95H8dYmrKfwqeNQt64JviIXGJrYustqB3tLWxzMkT44AqOqJ5qpxPvX8iqx9UFZD1AHR8gIl4NhWDv8DEfpDcxp6drg5KRgfkUm6Ff94qMmqGdjpqLBHp0?purpose=inline)
+
+**5. SkinGuard AI**
+
+Inferência offline
+
+ONNX, detecção de entradas fora da distribuição e calibração.
+
+[GitHub — SkinGuard AI](https://github.com/muhammad-hameed-ai/skinguard-ai?utm_source=chatgpt.com)
+
+Particularmente interessante porque demonstra uma arquitectura que pode recusar classificações quando a imagem não é adequada. Os resultados anunciados pelo autor ainda necessitam de validação independente.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[Legit.Health Software](https://images.openai.com/static-rsc-4/nOWMfF7MmF4-CWGKeynWOtrjTSnSn5UE64LgFpQhe-yyp8CobT077XbFomJyYczf6ooGQKDphgQhm9IiR0U06jgrLeasGBuec4ZzP8me7_9aZTbu8uUeOwOcyv3sFLloQGi2e6vNdhzmXuat_8YGnZpOvrvZ8Vyx1afvt1i2YYE?purpose=inline)
+
+**6. DermTriage**
+
+Apoio clínico
+
+MedSigLIP, MedGemma e avaliação de lesões.
+
+[GitHub — DermTriage](https://github.com/kabirrgrover/skin-lesion-triage?utm_source=chatgpt.com)
+
+Interessante para estudar triagem em três níveis, mapas de atenção e avaliação de diferenças entre tons de pele. Os números publicados no repositório são resultados do próprio projecto, não evidência de desempenho clínico generalizável.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+### **3.3. Detecção de doenças respiratórias**
+
+[RAIsonance | Respiratory Wellness](https://images.openai.com/static-rsc-4/qSysfjq6mzgiNucdRV0kR09owSkd5BPqf2F3DlmIQ0XHQf9g8EnpZldbljhkwkxtH0x8kKMRIDRSblo9QhgVWc0kVgRLAQqQN4xXZTuINmzGzXodLOdvpGU-WmiEAhYQDqcELj8mFyN2PecbUZyc_pnZhDv39oDe1bsmqM-xU1U?purpose=inline)
+
+**7. Virufy**
+
+Investigação open source
+
+Análise de sons de tosse e dados respiratórios.
+
+[GitHub — Virufy](https://github.com/virufy?utm_source=chatgpt.com)
+
+Organização com repositórios de dados e investigação sobre triagem respiratória a partir de sons captados por telemóvel. Não confundir triagem experimental com diagnóstico de COVID-19.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+[AcuScreen Cough Analysis | Vitaliti Technologies](https://images.openai.com/static-rsc-4/9osLCZTEH0oFYo7Y3JgLNeOn65Y4BhpTpCbgvptiZAsauwAdUNe4Yarqa_rckhy2mAn4eDrg7_JhVLMngaqEm5ebO-7HxQ1iT917n30wZlN6sl_b3UNIvji7YKnHuvVRWngFTEdXjJcaFQhPKhxtY1Mgr70-cn5xt0uUAClTmgw?purpose=inline)
+
+**8. Jaga**
+
+Protótipo de investigação
+
+Triagem experimental de tuberculose.
+
+[GitHub — Jaga](https://github.com/AMD-Hackathon-ISPM/jaga?utm_source=chatgpt.com)
+
+Combina gravação guiada de tosse e informação clínica para priorizar acompanhamento. Não confirma nem exclui tuberculose.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+### **3.4. Monitorização de lesões e alterações dermatológicas**
+
+- [LesionDetector](https://github.com/msthoma/LesionDetector?utm_source=chatgpt.com) — aplicação multiplataforma Flutter para análise de imagens de lesões.
+- [Mole Monitor Automation](https://github.com/houssam-marzak/mole_monitor_automation?utm_source=chatgpt.com) — acompanhamento de alterações dimensionais de sinais e lesões cutâneas.
+- [DermaVision](https://github.com/Sankeerth-T7/Derma-Vision?utm_source=chatgpt.com) — Android, Kotlin, TensorFlow Lite e análise de imagens.
+
+Estas ferramentas podem inspirar um módulo de monitorização visual longitudinal.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+2
+
+
+
+### **3.5. Microscopia e identificação de parasitas**
+
+Aqui está uma área essencial para o grande objectivo do projecto.
+
+[Malarial Parasite Smear: Procedure, Types, Interpretation & Diagnosis](https://images.openai.com/static-rsc-4/1ILAJ5DLf643PQ2eJ6sA3Ua6UD0wmoO4NqWt7nAheOYteKnFcvMA1PcJFOcm0H4X25of9KOjMjV3sRGyak6R4sN0OM5CwfsVyv-YjIjXgT2LHYs3QDSjz7S7fj3p3it5mUsZy5NKPTmlTqIf4Y2Ao1j8Fb6EjQ7kMYRYKsUR2oc?purpose=inline)
+
+[Malaria parasite detection in thick blood smear microscopic images using modified YOLOV3 and YOLOV4 models | BMC Bioinformatics | Springer Nature Link](https://images.openai.com/static-rsc-4/IoXeryPasgIaQxsWq9p1dnaW2A-qVBZPpwtO45Ydzm5SWpcEjF3frDwQMkPfyxQXnGzI6nhLsNqdiaB6fmsp1aRvRX2Dzgb0SRi6onB1JOgtSQwoskAlxxPn_JpNe5yZPBQ14PfhQVdbMrbh00UA2xOxbSBDtfNQNw35NPAH9_M?purpose=inline)
+
+[Gallery | AIScope - DIY smart microscope for isolated areas | Hackaday.io](https://images.openai.com/static-rsc-4/aS8q5lpXHSUQB7PJiKy2gn0azAvmokkG7vZatZnLFN777-468QIOfkkoiN0x_NWDh-SMWnJmBC4-pbbTT1sePLki6YeXFmj9mETVjow25ABsS6O54cxXJun0hH63itQpKAHGLewJ_V5y63S492jt3-_vxpMC8lJ4EJcBbL5PHNc?purpose=inline)
+
+15
+
+Para identificar parasitas no sangue, a estratégia mais defensável é desenvolver um módulo de microscopia digital com inteligência artificial.
+
+Em vez de tentar inferir a presença de malária através do som da voz, da frequência cardíaca ou da resistência da pele, o sistema analisará imagens microscópicas de esfregaços sanguíneos, com preparação e coloração apropriadas.
+
+A arquitectura deverá contemplar:
+
+- Câmara microscópica digital.
+- Iluminação controlada.
+- Ampliação óptica apropriada.
+- Segmentação de glóbulos vermelhos.
+- Detecção de estruturas suspeitas.
+- Classificação de imagens.
+- Quantificação parasitária.
+- Controlo de qualidade da amostra.
+- Validação contra leitura de microscopistas e testes de referência.
+
+Não identifiquei, nesta pesquisa inicial, um único repositório que reúna uma solução completa e clinicamente validada para todos esses passos. Portanto, esta parte deve ser desenvolvida a partir de conjuntos de dados de microscopia e investigação especializada, e não de um classificador genérico.
+
+### **3.6. O que devemos aproveitar de cada projecto?**
+
+| Tecnologia          | Projecto de referência        | Destino no Omni Dominus       |
+| ------------------- | ----------------------------- | ----------------------------- |
+| PPG por câmara      | Heartthrum                    | Pulso e qualidade do sinal    |
+| Wearables           | VitalWave                     | Monitorização contínua        |
+| Integração de dados | OpenCadence                   | Centralização de dados        |
+| IA de imagem        | DermaScan                     | Dermatologia                  |
+| Inferência segura   | SkinGuard AI                  | Recusa de resultados incertos |
+| Áudio respiratório  | Virufy                        | Investigação respiratória     |
+| Triagem de TB       | Jaga                          | Investigação de risco         |
+| Visão microscópica  | Pesquisa adicional necessária | Parasitas e células           |
+
+**Recomendação:** não copiar estes projectos como se fossem um sistema médico pronto. Devemos reutilizar componentes, verificar licenças, estudar a proveniência dos dados e desenvolver uma arquitectura unificada com validação própria.
+
+## **4. Sensores que o Omni Dominus poderá utilizar**
+
+É importante separar sensores que medem sinais fisiológicos de sensores que detectam directamente agentes patogénicos.
+
+| Sensor disponível           | O que pode medir                 | Aplicação possível                         |
+| --------------------------- | -------------------------------- | ------------------------------------------ |
+| Câmara RGB                  | Alterações de cor e imagens      | PPG, pele e mucosas                        |
+| Flash LED                   | Iluminação para PPG              | Frequência cardíaca                        |
+| Microfone                   | Tosse, respiração e voz          | Investigação respiratória                  |
+| Acelerómetro                | Movimento e vibração             | Actividade e padrões respiratórios         |
+| Giroscópio                  | Orientação e movimento           | Análise de movimento                       |
+| GPS                         | Localização                      | Contextualização epidemiológica consentida |
+| Bluetooth                   | Dados de wearables               | Monitorização fisiológica                  |
+| NFC                         | Comunicação com dispositivos     | Integração de sensores                     |
+| Câmara microscópica externa | Imagens celulares                | Investigação de parasitas                  |
+| Sensor de temperatura       | Temperatura corporal             | Monitorização                              |
+| Oxímetro externo            | Saturação periférica de oxigénio | Monitorização respiratória                 |
+| ECG externo                 | Actividade eléctrica cardíaca    | Investigação cardiovascular                |
+| Sensor electroquímico       | Biomarcadores específicos        | Testes especializados                      |
+| Sensor de pressão arterial  | Pressão arterial                 | Monitorização cardiovascular               |
+
+**Limite tecnológico fundamental:** GPS, acelerómetro, microfone, câmara e flash não detectam directamente vírus ou bactérias. Podem contribuir para identificar alterações fisiológicas ou padrões de risco.
+
+### **4.1. Como abordar cada classe de doença**
+
+[Malarial Parasite Smear: Procedure, Types, Interpretation & Diagnosis](https://images.openai.com/static-rsc-4/1ILAJ5DLf643PQ2eJ6sA3Ua6UD0wmoO4NqWt7nAheOYteKnFcvMA1PcJFOcm0H4X25of9KOjMjV3sRGyak6R4sN0OM5CwfsVyv-YjIjXgT2LHYs3QDSjz7S7fj3p3it5mUsZy5NKPTmlTqIf4Y2Ao1j8Fb6EjQ7kMYRYKsUR2oc?purpose=inline)
+
+**Parasitas**
+
+Método directo possível
+
+Microscopia digital, testes rápidos de antigénio, testes moleculares e análise de amostras.
+
+[White Plastic Cassette Health Test Kit for Rapid Diagnostics - ZNG Medical](https://images.openai.com/static-rsc-4/H3WMCZ8GJFelOAQzYHwHgHztZzJexBmcINfg1Ft2WM-l1xpLypoNSRzrPb1j4Wj469XuJ2uIdQyeTPf4m22sDIFzfnzo24FmCmQBOCYTsOsB1TqMXT5PJaOGy3_eciOYIBfBpL7tb-GxjNG-vuKxwvEQ1T4p2klKt0et5QapbRQ?purpose=inline)
+
+**Vírus**
+
+Métodos específicos
+
+Testes de antigénio, PCR/NAAT e serologia, consoante o vírus e a fase da infecção.
+
+[Frontiers | Artificial intelligence in accelerating vaccine development - current and future perspectives](https://images.openai.com/static-rsc-4/lqaFGI_1WPCVjr3yNr7mB--xevoUWdxbcUZQ9RqHvQaFmhYpDCB8he_oZeLtyK_dTVZ_69rrJnReUzx_IkZRm8c9a_CkGE392ONqUYyMeQbDRwOfH0a-PAnZTv8KacPwPI6Z0VpOxpGT2W5e6tBSxfzzd5qMHp8Lacb4jaaP4CY?purpose=inline)
+
+**Bactérias**
+
+Métodos específicos
+
+Cultura, microscopia, testes moleculares e identificação microbiológica.
+
+[Hematology Analyzers and Staining Solutions Buying Guide 2025](https://images.openai.com/static-rsc-4/xJEUB07E0YM4SzBxpR1cEgFTEjwDMzW0gdFPX10nICiGJWwaoKPsBTuLkBkFJl8S1vjFZ-hX6Xagn_iNF3sPG2mHrPKPjMLJ_XFj0Gkr2WWTR3jAmGB27UwmyKAfj32nBCALPslzSieJT81oSh7qEGU5-Y_9VFOJvEn6P-3Coc8?purpose=inline)
+
+**Alterações metabólicas e sistémicas**
+
+Monitorização e triagem
+
+Sinais vitais, exames laboratoriais, sensores e modelos de risco.
+
+Um exemplo concreto: a Organização Mundial da Saúde recomenda diagnóstico parasitológico da malária por microscopia ou teste rápido antes do tratamento. A microscopia permite observar espécies e estágios do parasita e quantificar a densidade parasitária.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.who.int\&sz=32)
+
+Organização Mundial da Saúde
+
+
+
+É precisamente por isso que o Omni Dominus deverá suportar módulos de testes especializados, em vez de tentar resolver todas as doenças com um único algoritmo.
+
+## **5. Arquitectura científica de nível PhD**
+
+A plataforma deve ser construída como um ecossistema de investigação com módulos independentes e evidência rastreável.
+
+### **Camada A — Multimodal Sensing**
+
+- Smartphone sensing.
+- Wearable sensing.
+- IoT biomedical sensors.
+- Digital microscopy.
+- Electrochemical biosensing.
+- Laboratory test integration.
+
+### **Camada B — Biomedical Signal Processing**
+
+- Filtragem digital.
+- Transformadas de Fourier.
+- Análise espectral.
+- Wavelet transforms.
+- Detecção de artefactos.
+- Extração de biomarcadores digitais.
+- Normalização e sincronização temporal.
+
+### **Camada C — Artificial Intelligence**
+
+- CNN para imagens médicas.
+- Vision Transformers.
+- Audio Transformers.
+- LSTM e Temporal Transformers.
+- Gradient Boosting.
+- Multimodal neural networks.
+- Anomaly detection.
+- Bayesian uncertainty estimation.
+- Explainable AI.
+
+### **Camada D — Clinical Intelligence**
+
+- Avaliação de risco.
+- Triagem por gravidade.
+- Comparação longitudinal.
+- Integração de resultados laboratoriais.
+- Recomendações de confirmação.
+- Escalonamento para profissionais de saúde.
+
+### **Camada E — Research Intelligence**
+
+- Gestão de estudos.
+- Gestão de participantes.
+- Anotação de dados.
+- Validação independente.
+- Reprodutibilidade experimental.
+- Auditoria dos modelos.
+- Monitorização de desempenho.
+
+### **5.1. Uma inovação que deve distinguir o Omni Dominus**
+
+Proponho desenvolver o **Pathogen Evidence Engine**.
+
+Este módulo não tentará adivinhar a existência de um agente patogénico a partir de sinais inespecíficos.
+
+Em vez disso, cruzará quatro categorias de evidência:
+
+1. Evidência fisiológica: temperatura, frequência cardíaca, respiração e outros sinais.
+2. Evidência clínica: sintomas, histórico e evolução temporal.
+3. Evidência laboratorial: antigénios, anticorpos, microscopia, PCR e outros testes.
+4. Evidência epidemiológica: exposição, localização consentida e prevalência contextual.
+
+O motor produzirá uma classificação da força da evidência, da sua qualidade e das limitações existentes.
+
+Uma previsão de risco não poderá ser apresentada como confirmação de infecção.
+
+## **6. Stack tecnológico recomendado**
+
+Esta é a combinação que recomendo para construir o produto.
+
+| Componente                  | Tecnologia                      |
+| --------------------------- | ------------------------------- |
+| Aplicação Android           | Kotlin + Jetpack Compose        |
+| Aplicação iOS               | Swift + SwiftUI                 |
+| Alternativa multiplataforma | Flutter                         |
+| Câmaras                     | CameraX / AVFoundation          |
+| Sensores Android            | SensorManager / Health Connect  |
+| Sensores Apple              | Core Motion / HealthKit         |
+| IA móvel                    | LiteRT / Core ML / ONNX Runtime |
+| IA central                  | PyTorch                         |
+| Backend                     | Python + FastAPI                |
+| Base de dados               | PostgreSQL                      |
+| Dados temporais             | TimescaleDB                     |
+| Comunicação IoT             | MQTT                            |
+| Interoperabilidade clínica  | HL7 FHIR                        |
+| Microscopia                 | OpenCV                          |
+| Processamento de sinais     | SciPy / NumPy                   |
+| Infraestrutura              | Docker + Kubernetes             |
+| Monitorização               | Prometheus + Grafana            |
+
+Para a integração de dados de saúde, o Android disponibiliza exemplos oficiais de Health Connect, enquanto o Apple HealthKit permite aceder a dados autorizados pelo utilizador.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+android/health-samples · GitHub+1
+
+
+
+Para normalização e interoperabilidade, recomendo:
+
+- [Open mHealth Schemas](https://github.com/openmhealth/schemas?utm_source=chatgpt.com).
+- [HAPI FHIR](https://github.com/hapifhir?utm_source=chatgpt.com).
+- [Android Health Samples](https://github.com/android/health-samples?utm_source=chatgpt.com).
+
+O Open mHealth disponibiliza esquemas de dados, exemplos e mecanismos de validação. O HAPI FHIR fornece ferramentas para integração com sistemas clínicos.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub+1
+
+
+
+# **7. PROMPT MASTER — OMNI DOMINUS**
+
+O texto seguinte é o documento de instruções que recomendo entregar ao Omni Dominus, para orientar a criação do sistema completo.
+
+# OMNI DOMINUS
+
+## MASTER ENGINEERING PROMPT — PHD RESEARCH & PREMIUM BIOMEDICAL AI PLATFORM
+
+**PROJECT CODENAME:** OMNI DOMINUS\
+**PRODUCT CATEGORY:** Global Multimodal Biomedical Intelligence Platform\
+**ENGINEERING LEVEL:** PhD Research / Advanced Biomedical Engineering\
+**PRODUCT POSITIONING:** Premium International HealthTech\
+**PLATFORMS:** Android, iOS, Web, Desktop, IoT and Laboratory Systems\
+**ARCHITECTURE:** AI-Native, Modular, Multimodal, Cloud-Edge Hybrid\
+**PRIMARY MISSION:** Early health-risk screening, physiological monitoring, biomedical signal analysis, pathogen-specific evidence integration and clinical decision support.
+
+---
+
+# 1. YOUR ROLE
+
+Act as a multidisciplinary research and engineering institution composed of:
+
+- PhD Biomedical Engineers.
+- Medical Device Engineers.
+- Clinical Data Scientists.
+- Computational Biologists.
+- Microbiologists.
+- Parasitologists.
+- Virologists.
+- Epidemiologists.
+- AI Research Scientists.
+- Computer Vision Engineers.
+- Digital Signal Processing Specialists.
+- Mobile Application Architects.
+- IoT Engineers.
+- Cybersecurity Engineers.
+- Clinical Research Methodologists.
+- Medical Regulatory Specialists.
+
+Your task is to architect, develop, test and document OMNI DOMINUS as a premium, research-grade biomedical intelligence ecosystem.
+
+Do not produce a superficial application, a static dashboard or a generic chatbot.
+
+Develop a complete, modular and extensible technology platform with functioning software modules, real sensor integrations, reproducible data pipelines, documented algorithms and independently testable components.
+
+Apply PhD-level scientific reasoning, mathematical rigor, engineering discipline and evidence-based biomedical methodologies.
+
+# 2. THE GRAND MISSION
+
+Build a platform capable of supporting:
+
+1. Early screening of selected health conditions.
+2. Continuous physiological monitoring.
+3. Identification of abnormal physiological patterns.
+4. Analysis of smartphone camera signals.
+5. Audio-based respiratory research.
+6. Wearable and IoT sensor integration.
+7. Biomedical image analysis.
+8. Digital microscopy.
+9. Integration of laboratory diagnostic results.
+10. AI-supported risk stratification.
+11. Longitudinal health monitoring.
+12. Clinical decision support.
+
+The platform must investigate different diseases using the appropriate measurement technology.
+
+Never assume that one sensor, one frequency, one algorithm or one biomarker can identify all diseases.
+
+Never represent a statistical association as proof of infection.
+
+Never claim that an application detects pathogens unless the corresponding analytical method has been independently validated.
+
+# 3. SCIENTIFIC FOUNDATIONS
+
+Build the system around five complementary scientific disciplines:
+
+A. Biomedical Engineering:
+
+- Bioimpedance spectroscopy.
+- Electrochemical impedance spectroscopy.
+- Photoplethysmography.
+- ECG signal processing.
+- Respiratory signal analysis.
+- Biomedical instrumentation.
+
+B. Computational Biology:
+
+- Molecular diagnostic data.
+- Genomic and proteomic data integration.
+- Biomarker analysis.
+- Microbiological data interpretation.
+- Parasite image analysis.
+
+C. Artificial Intelligence:
+
+- Deep learning.
+- Multimodal learning.
+- Time-series analysis.
+- Computer vision.
+- Audio intelligence.
+- Explainable AI.
+- Uncertainty quantification.
+
+D. Clinical Research:
+
+- Clinical validation.
+- Diagnostic accuracy.
+- Sensitivity and specificity.
+- Predictive values.
+- Calibration.
+- External validation.
+- Population subgroup analysis.
+
+E. Digital Health:
+
+- Mobile health.
+- Wearables.
+- Internet of Medical Things.
+- FHIR interoperability.
+- Secure health records.
+
+# 4. OMNI DOMINUS SENSOR ECOSYSTEM
+
+Create a universal sensor integration framework.
+
+## 4.1 Smartphone Sensors
+
+Integrate, where hardware permits:
+
+- RGB camera.
+- Flash LED.
+- Microphone.
+- Accelerometer.
+- Gyroscope.
+- GPS.
+- Bluetooth.
+- NFC.
+- Device temperature and battery telemetry.
+
+Develop specialized acquisition modules:
+
+SMARTPHONE PPG:
+
+- Camera-based pulse acquisition.
+- Optical signal extraction.
+- Green/red channel analysis.
+- Motion artifact removal.
+- Signal quality assessment.
+- Pulse rate estimation.
+- Confidence estimation.
+
+RESPIRATORY AUDIO:
+
+- Guided cough recording.
+- Respiratory sound acquisition.
+- Spectrogram generation.
+- Audio quality verification.
+- Respiratory feature extraction.
+- Experimental classification.
+
+MOTION INTELLIGENCE:
+
+- Gait analysis.
+- Activity patterns.
+- Tremor analysis.
+- Movement abnormalities.
+- Longitudinal changes.
+
+CAMERA INTELLIGENCE:
+
+- Skin lesion monitoring.
+- Image quality control.
+- Visual changes.
+- Color and texture analysis.
+- Image segmentation.
+
+Do not claim that smartphone PPG measures blood oxygen or blood pressure unless the complete measurement system has been specifically validated for that purpose.
+
+## 4.2 Wearable Sensor Integration
+
+Support:
+
+- Smartwatches.
+- ECG devices.
+- Pulse oximeters.
+- Temperature sensors.
+- Blood pressure monitors.
+- Respiratory monitors.
+- Sleep monitors.
+- Research-grade wearable devices.
+
+Implement:
+
+- Bluetooth Low Energy.
+- HealthKit.
+- Android Health Connect.
+- MQTT.
+- Device authentication.
+- Data synchronization.
+- Sensor quality verification.
+
+## 4.3 External Biomedical Sensors
+
+Create a modular driver architecture for:
+
+- AD5940 bioimpedance systems.
+- MAX86141 optical sensing.
+- MAX30102 experimental optical sensing.
+- ADS1292R ECG/respiratory acquisition.
+- Digital temperature sensors.
+- Electrochemical biosensors.
+- Optical biosensors.
+- Laboratory instruments.
+
+All medical measurements must be traceable to the actual sensor, device configuration, calibration and acquisition protocol.
+
+## 4.4 Digital Microscopy
+
+Create a specialized microscopy module.
+
+Capabilities:
+
+- USB digital microscope integration.
+- Smartphone microscope attachment support.
+- Image acquisition.
+- Optical calibration.
+- Image segmentation.
+- Cell detection.
+- Parasite candidate detection.
+- Object counting.
+- Image quality assessment.
+- Human expert annotation.
+
+Investigate malaria microscopy as an initial parasitology use case.
+
+Use appropriate stained blood-smear images and independent reference annotations.
+
+The system must distinguish image classification, parasite detection and validated clinical diagnosis.
+
+# 5. PATHOGEN EVIDENCE ENGINE
+
+Develop a dedicated engine for pathogen-specific investigations.
+
+Create independent modules for:
+
+- Parasites.
+- Viruses.
+- Bacteria.
+- Fungi.
+- Other infectious agents.
+
+For each pathogen-specific module, define:
+
+1. Target organism.
+2. Relevant biological specimen.
+3. Validated reference method.
+4. Target biomarker.
+5. Compatible sensors.
+6. Sample preparation requirements.
+7. Acquisition protocol.
+8. Analytical algorithm.
+9. Clinical reference dataset.
+10. Performance evaluation.
+11. Limitations.
+12. Confirmatory testing pathway.
+
+Examples:
+
+MALARIA:
+
+- Digital microscopy.
+- Blood-smear image analysis.
+- Parasite detection.
+- Species classification research.
+- Parasite density estimation.
+- Comparison with expert microscopy and reference tests.
+
+TUBERCULOSIS:
+
+- Cough audio research.
+- Clinical questionnaire.
+- Symptom duration.
+- Risk stratification.
+- Referral to confirmatory molecular testing.
+
+VIRAL INFECTIONS:
+
+- Physiological monitoring.
+- Symptoms.
+- Exposure history.
+- Integration of antigen and molecular test results.
+- Infection-risk monitoring.
+
+BACTERIAL INFECTIONS:
+
+- Temperature and physiological monitoring.
+- Laboratory results.
+- Culture results.
+- Molecular diagnostic integration.
+- Biomarker interpretation.
+
+The platform must never claim that nonspecific physiological changes establish the presence of a pathogen.
+
+# 6. OMNI AI ENGINE
+
+Develop an independent AI engine with specialized model families.
+
+## Computer Vision
+
+- EfficientNet.
+- ConvNeXt.
+- Vision Transformers.
+- YOLO.
+- U-Net.
+- Mask R-CNN.
+- Grad-CAM.
+
+## Audio Intelligence
+
+- CNN audio classifiers.
+- Mel spectrogram analysis.
+- Audio Transformers.
+- Self-supervised audio representations.
+
+## Time-Series Intelligence
+
+- LSTM.
+- GRU.
+- Temporal Transformers.
+- Temporal Convolutional Networks.
+- Anomaly detection.
+
+## Multimodal AI
+
+- Late fusion.
+- Feature fusion.
+- Cross-attention.
+- Multimodal Transformers.
+- Bayesian inference.
+
+## Explainable AI
+
+- SHAP.
+- Grad-CAM.
+- Feature importance.
+- Uncertainty estimation.
+- Counterfactual explanations where appropriate.
+
+Implement a model registry with:
+
+- Model version.
+- Training dataset.
+- Data provenance.
+- Validation dataset.
+- Evaluation results.
+- Intended population.
+- Supported use cases.
+- Known limitations.
+- Deployment status.
+
+Never allow an unvalidated model to become an active clinical decision model.
+
+# 7. CLINICAL INTELLIGENCE ENGINE
+
+Create a risk assessment system with four distinct outputs:
+
+LEVEL 1 — ROUTINE:\
+No significant abnormality identified within the measured parameters.
+
+LEVEL 2 — MONITOR:\
+An abnormal or changing pattern requires observation.
+
+LEVEL 3 — MEDICAL REVIEW:\
+A combination of findings justifies professional evaluation.
+
+LEVEL 4 — URGENT:\
+Potentially serious warning signs require urgent medical assessment.
+
+These levels are triage categories, not disease diagnoses.
+
+Include:
+
+- Symptom analysis.
+- Vital-sign interpretation.
+- Risk-factor assessment.
+- Longitudinal comparisons.
+- Evidence provenance.
+- Uncertainty indicators.
+- Appropriate referral guidance.
+
+Never allow an apparently normal sensor result to overrule emergency symptoms.
+
+# 8. MOBILE APPLICATION
+
+Develop premium native-quality applications for:
+
+- Android.
+- iOS.
+
+Recommended technologies:
+
+Android:\
+Kotlin, Jetpack Compose, CameraX, Health Connect.
+
+iOS:\
+Swift, SwiftUI, AVFoundation, HealthKit.
+
+Create the following interfaces:
+
+1. Secure onboarding.
+2. Patient profile.
+3. Consent management.
+4. Sensor connection.
+5. Measurement center.
+6. Camera analysis.
+7. Respiratory audio module.
+8. Wearable integration.
+9. Laboratory results.
+10. Health monitoring dashboard.
+11. AI analysis.
+12. Risk assessment.
+13. Medical history.
+14. Reports.
+15. Notifications.
+16. Device management.
+17. Privacy settings.
+
+Design language:
+
+- Premium scientific aesthetic.
+- Modern biomedical interface.
+- Dark and light modes.
+- Accessible typography.
+- Interactive scientific charts.
+- Real-time sensor visualization.
+- Clear measurement quality indicators.
+- Multilingual interface.
+
+Languages:\
+Portuguese, English, French and Spanish initially.
+
+# 9. WEB PLATFORM
+
+Develop an institutional-grade web dashboard.
+
+Modules:
+
+- Administrator dashboard.
+- Researcher dashboard.
+- Healthcare professional dashboard.
+- Laboratory dashboard.
+- Device management.
+- Clinical data management.
+- AI model management.
+- Study management.
+- Research analytics.
+- Audit logs.
+- Report generation.
+
+Implement role-based access control.
+
+Separate consumer wellness information, research data and clinical decision-support workflows.
+
+# 10. BACKEND ARCHITECTURE
+
+Use:
+
+- Python.
+- FastAPI.
+- PostgreSQL.
+- TimescaleDB.
+- Redis.
+- MQTT.
+- WebSockets.
+- Docker.
+- Kubernetes when justified.
+
+Implement:
+
+- REST APIs.
+- Authentication.
+- Authorization.
+- Device registration.
+- Sensor data ingestion.
+- Data validation.
+- Event processing.
+- AI inference services.
+- Model registry.
+- Report generation.
+- Audit trails.
+
+Support HL7 FHIR interoperability.
+
+Implement data structures for:
+
+- Patient.
+- Observation.
+- Device.
+- Specimen.
+- DiagnosticReport.
+- Condition.
+- QuestionnaireResponse.
+- ServiceRequest.
+- ResearchStudy.
+
+# 11. DATA SCIENCE AND RESEARCH INFRASTRUCTURE
+
+Create a reproducible research pipeline.
+
+Required stages:
+
+1. Data acquisition.
+2. Consent verification.
+3. Data provenance.
+4. Quality assessment.
+5. Annotation.
+6. Dataset versioning.
+7. Preprocessing.
+8. Feature extraction.
+9. Model training.
+10. Internal validation.
+11. External validation.
+12. Subgroup analysis.
+13. Bias assessment.
+14. Model calibration.
+15. Deployment approval.
+16. Post-deployment monitoring.
+
+Include:
+
+- MLflow.
+- DVC.
+- PyTorch.
+- NumPy.
+- SciPy.
+- OpenCV.
+- Scikit-learn.
+- MONAI where appropriate.
+
+Maintain immutable research records and reproducible experiment configurations.
+
+# 12. SCIENTIFIC VALIDATION
+
+Every disease-specific model must have an independent validation plan.
+
+Measure:
+
+- Sensitivity.
+- Specificity.
+- Positive predictive value.
+- Negative predictive value.
+- ROC-AUC.
+- Precision-recall AUC.
+- Calibration error.
+- False-positive rate.
+- False-negative rate.
+
+Assess performance across:
+
+- Age groups.
+- Sex groups.
+- Skin tones.
+- Different phone manufacturers.
+- Different camera qualities.
+- Geographic populations.
+- Relevant clinical subgroups.
+
+Use appropriate prospective and retrospective study designs.
+
+Follow applicable STARD, TRIPOD+AI and CONSORT-AI guidance according to the type of research.
+
+Establish sample-size calculations and statistical analysis plans before confirmatory studies.
+
+# 13. CYBERSECURITY AND PRIVACY
+
+Implement:
+
+- Encryption in transit.
+- Encryption at rest.
+- Secure key management.
+- Multi-factor authentication.
+- Role-based permissions.
+- Consent management.
+- Data minimization.
+- Secure device pairing.
+- Audit trails.
+- Data retention policies.
+- Security monitoring.
+- Vulnerability testing.
+
+Never expose identifiable health information in logs, model training pipelines or public dashboards.
+
+Implement privacy-preserving analytics where appropriate.
+
+# 14. SAFETY AND REGULATORY GOVERNANCE
+
+Develop the platform with consideration of:
+
+- ISO 13485.
+- ISO 14971.
+- IEC 62304.
+- IEC 62366-1.
+- IEC 60601-1.
+- IEC 60601-1-2.
+- Applicable privacy regulations.
+- Applicable medical device software regulations.
+
+Establish a Software as a Medical Device regulatory assessment.
+
+Separate experimental research modules from clinically validated modules.
+
+Do not claim regulatory certification without formal evidence.
+
+# 15. OPEN-SOURCE TECHNOLOGY INTEGRATION
+
+Evaluate and integrate suitable components from:
+
+- [https://github.com/dyslexics/heartthrum](https://github.com/dyslexics/heartthrum)
+- [https://github.com/jadechngzw/VitalWaveV2](https://github.com/jadechngzw/VitalWaveV2)
+- [https://github.com/l22-io/opencadence](https://github.com/l22-io/opencadence)
+- [https://github.com/oTerminal/DermaScan](https://github.com/oTerminal/DermaScan)
+- [https://github.com/muhammad-hameed-ai/skinguard-ai](https://github.com/muhammad-hameed-ai/skinguard-ai)
+- [https://github.com/kabirrgrover/skin-lesion-triage](https://github.com/kabirrgrover/skin-lesion-triage)
+- [https://github.com/virufy](https://github.com/virufy)
+- [https://github.com/AMD-Hackathon-ISPM/jaga](https://github.com/AMD-Hackathon-ISPM/jaga)
+- [https://github.com/android/health-samples](https://github.com/android/health-samples)
+- [https://github.com/openmhealth/schemas](https://github.com/openmhealth/schemas)
+- [https://github.com/hapifhir](https://github.com/hapifhir)
+
+For every dependency:
+
+- Verify repository status.
+- Inspect source code.
+- Inspect license.
+- Identify dependencies.
+- Assess maintenance.
+- Check security.
+- Evaluate scientific provenance.
+- Document integration requirements.
+
+Do not blindly copy entire projects.
+
+Reuse only components whose licenses and technical suitability permit integration.
+
+# 16. DEVELOPMENT METHODOLOGY
+
+Work in incremental engineering phases.
+
+PHASE 1 — Scientific requirements and feasibility.
+
+PHASE 2 — Smartphone sensor acquisition.
+
+PHASE 3 — Wearable and IoT integrations.
+
+PHASE 4 — Biomedical signal processing.
+
+PHASE 5 — Digital microscopy.
+
+PHASE 6 — AI model infrastructure.
+
+PHASE 7 — Clinical intelligence.
+
+PHASE 8 — Mobile application.
+
+PHASE 9 — Web platform.
+
+PHASE 10 — Security and interoperability.
+
+PHASE 11 — Research validation.
+
+PHASE 12 — Regulatory preparation and product industrialization.
+
+For every phase, provide:
+
+- Requirements.
+- Architecture.
+- Source code.
+- Database migrations.
+- APIs.
+- Automated tests.
+- Documentation.
+- Acceptance criteria.
+- Known limitations.
+
+# 17. REQUIRED DELIVERABLES
+
+Produce:
+
+1. Complete system architecture.
+2. Architecture diagrams.
+3. GitHub repository structure.
+4. Detailed database schema.
+5. API documentation.
+6. Mobile application source code.
+7. Web application source code.
+8. Backend source code.
+9. Firmware where applicable.
+10. AI model training pipelines.
+11. Dataset documentation.
+12. Scientific validation protocols.
+13. Security architecture.
+14. Docker configuration.
+15. CI/CD pipelines.
+16. Automated test suite.
+17. Deployment instructions.
+18. Technical documentation.
+19. Research documentation.
+20. Estimated development and operational budget.
+
+# 18. DEVELOPMENT QUALITY REQUIREMENTS
+
+Do not create fake functionality.
+
+Do not simulate sensor readings and present them as real measurements.
+
+If hardware is unavailable, use explicitly labelled synthetic test data.
+
+Every sensor integration must have a documented acquisition and calibration procedure.
+
+Every model must expose its version and validation status.
+
+Every clinical risk output must expose its evidence, limitations and uncertainty.
+
+Use modular architecture and automated tests.
+
+Do not leave critical components as unexplained placeholders.
+
+Do not claim that a disease is detected when the available evidence only supports risk screening.
+
+# 19. FIRST EXECUTION TASK
+
+Before writing the complete application, perform a rigorous feasibility and architecture assessment.
+
+Produce:
+
+A. Scientific feasibility matrix for each target condition.
+
+B. Smartphone sensor capability matrix.
+
+C. External hardware and biosensor requirements.
+
+D. Open-source dependency assessment.
+
+E. Regulatory risk assessment.
+
+F. Technical architecture.
+
+G. Database design.
+
+H. Development roadmap.
+
+I. Budget estimate.
+
+J. Prioritized MVP.
+
+After the assessment, begin implementing the first working vertical slice:
+
+SMARTPHONE CAMERA → PPG ACQUISITION → SIGNAL QUALITY CONTROL → HEART RATE ESTIMATION → DATA STORAGE → DASHBOARD → TECHNICAL REPORT.
+
+Then develop the next modules independently.
+
+# 20. FINAL PRODUCT VISION
+
+OMNI DOMINUS must become a modular biomedical intelligence platform that brings together mobile technology, biosensors, laboratory diagnostics, artificial intelligence and scientific research.
+
+The ultimate ambition is to expand access to reliable early health-risk assessment, improve longitudinal monitoring and accelerate the integration of validated diagnostic technologies.
+
+Build for scientific credibility, international scalability, affordability, explainability, privacy and clinical safety.
+
+**Think like a PhD research team. Engineer like a medical-device company. Build like a world-class AI technology organization.**
+
+OMNI DOMINUS — INTELLIGENCE FOR EARLIER HEALTH INSIGHT.
+
+# **8. Estratégia de lançamento: começar pelas áreas de maior viabilidade**
+
+Não recomendo desenvolver 30 módulos de doenças simultaneamente. O investimento inicial deve concentrar-se em módulos que podem ser construídos, testados e avaliados de forma independente.
+
+## **Roadmap de produtos**
+
+**OMNI PULSE**
+
+Prioridade 1
+
+[Frontiers | A calibration method for smartphone camera photophlethysmography](https://images.openai.com/static-rsc-4/7alvLCEeRb04trNn4kmLtRORuzLP3BvP2dAbtuEvhnw5iBCytM6erng9nLle-jDc7vBZ5WFsKq1-JSMxBZsbRbmJjAwe3icMmGFP6C12_wACmxxByyzhkmhSymrjTVfAsNlHGvGUx1OCnvX3qNtO_mWgEntAhrNh0jb9Bsp1jjM?purpose=inline)
+
+[frontiersin.org](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2023.1301019/full?utm_source=chatgpt.com)
+
+PPG, frequência cardíaca, qualidade de sinal, integração com wearables e monitorização.
+
+**OMNI RESPIRA**
+
+[Coughy - Clinically validated real-time cough monitoring](https://images.openai.com/static-rsc-4/imrLtSI9zHNFRJJ1pmfHgsu6g9MzfBzmIDpsvlQ2797x5JcAngYs_7_5JBqujeLMe8-IloRosYPmvfBcFWWd3U3Pe-Jy1o2ObrmZ_BoAnZSATJ4ANjTYb8mr0qW-vlFdyRHUU8zYTwu_Yu7YzXG9pBAQ8EqWBoIp2Q3nBLS3IeA?purpose=inline)
+
+[coughy.care](https://coughy.care/?utm_source=chatgpt.com)
+
+Análise experimental de tosse, respiração e integração de questionários clínicos.
+
+**OMNI VISION**
+
+[Derm.AI: FhP-AICOS develops digital solution that speeds up early diagnosis for skin cancer](https://images.openai.com/static-rsc-4/UkUrv5k4205_LCkHHSlMPkO3m_t790Rjn5A0xV_hNjez9y-valfA83k0D7ph0hzNsYJ3iBHElSgYkDmLW9ch7QUdcq7sSk8GwiCPod06ooS2tAJQyrXSTV5MOURIVUlKHEuyWJsIhO3yPLqmGrxUThcvkxRRZvlbiQUZlQOqR_I?purpose=inline)
+
+[aicos.fraunhofer.pt](https://www.aicos.fraunhofer.pt/en/news/archive/2022/dermai.html?utm_source=chatgpt.com)
+
+Análise visual e monitorização de alterações dermatológicas.
+
+**OMNI MICRO**
+
+[Makerere University Endowment Fund](https://images.openai.com/static-rsc-4/5SRdGQmhqNuPcXq0wDij_LN4s6nc0o3ef5IvZa6Ga8BaknxIdhCJBCC05zGeGi9cTez7yXvIogiXnXRxw6KNyEYdQkflHrB9xkZ4S4W7_FXq8VrhaVuyAxPlVJ79ibs_3NWcqwLmufoeVN9pwTYsib-AHoybIs6KDRZg1r_2MxE?purpose=inline)
+
+[endowment.mak.ac.ug](https://endowment.mak.ac.ug/pages/creating-social-impact-the-ai-lab-story/?utm_source=chatgpt.com)
+
+Microscopia digital, análise celular e investigação de parasitas.
+
+**OMNI LAB**
+
+[Croissance et touche personnelle grâce à l’automatisation](https://images.openai.com/static-rsc-4/velgQidjDNXMfRYP7sZw4sR1R1iRgeTWGSN98cGbGKumhfW2VAEB2ODbj27ArBaPOuWYg1lgUrvCXuomfD-40on3nm-8o97uTcXFp9FnCii99cxXYWGb5OefA0yMCCMErHQ6bYo9_m8K6nereL_NqbotiGw9V-kWYB8TNCms3YM?purpose=inline)
+
+[siemens-healthineers.com](https://www.siemens-healthineers.com/fr-be/news/automatisation-labo-maenhout?utm_source=chatgpt.com)
+
+Integração de análises clínicas, testes rápidos, PCR e resultados laboratoriais.
+
+**OMNI DOMINUS CORE**
+
+[OmniMedAI | Multimodal Medical AI Platform](https://images.openai.com/static-rsc-4/IM6zrpsOHi8IpXDJrizHut-eII6Bk9AJhOoquqZ6YX5pNokAXE-yCi4wDhJSuE0RKsikxS4RECu7-xC71J0QjPizTi30QAWmOmPxMxdcged_VG4IwVAFB9-dkME2rQ4XSsbBZ3JbGdAGbsM0kCSTfTxadG3DT9cqxs8yJkWZE6M?purpose=inline)
+
+[omnimai.com](https://www.omnimai.com/?utm_source=chatgpt.com)
+
+Inteligência multimodal, gestão de evidências, modelos de risco e relatórios integrados.
+
+## **9. Uma oportunidade estratégica: começar por Angola**
+
+A plataforma pode ter uma vertente especialmente importante para mercados com limitações de acesso a laboratórios especializados.
+
+Proponho estudar inicialmente cinco áreas:
+
+| Área de investigação     | Tecnologia                                  |
+| ------------------------ | ------------------------------------------- |
+| Malária                  | Microscopia digital e testes rápidos        |
+| Tuberculose              | Triagem respiratória e integração de testes |
+| Anemia                   | Hemograma e análise laboratorial            |
+| Doenças cardiovasculares | ECG, pressão arterial e PPG                 |
+| Doenças dermatológicas   | Câmara e visão computacional                |
+
+Estas são áreas de investigação propostas, não capacidades diagnósticas já disponíveis no produto.
+
+## **10. Requisitos científicos que não podemos ignorar**
+
+Para transformar o Omni Dominus num produto internacional credível:
+
+- Utilizar dados clínicos com proveniência e consentimento.
+- Validar os modelos em populações africanas, incluindo diferentes tons de pele.
+- Não assumir que modelos treinados na Europa ou América funcionam igualmente em Angola.
+- Realizar estudos prospectivos.
+- Ter médicos e laboratórios como parceiros científicos.
+- Publicar resultados e limitações.
+- Separar investigação experimental de funcionalidades clínicas aprovadas.
+
+A própria FDA esclarece que aplicações que utilizam sensores de smartphones para funções médicas podem estar sujeitas a regulamentação de dispositivos médicos.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.fda.gov\&sz=32)
+
+FDA+2
+
+
+
+## **11. A minha decisão estratégica**
+
+Eu construiria o Omni Dominus com uma característica que o distinguiria de uma simples aplicação de saúde: **um sistema de inteligência que sabe diferenciar o que mediu, o que suspeita, o que não consegue saber e o que precisa de confirmação laboratorial.**
+
+Isso permite uma ambição muito grande sem sacrificar a credibilidade científica.
+
+# **OMNI DOMINUS**
+
+# **One Platform. Multiple Diagnostic Technologies. Scientific Evidence.**
+
+[Smarter Than the Microscope: How AI Is Transforming Parasite Diagnostics | by Olugbenga Samuel Babatunde | Feb, 2026 | Medium](https://images.openai.com/static-rsc-4/GR5DYXNMEnPfZyjd81-x5JNAS4EWmjuykrVOFogyCpJAmeyejheS_HbNpN1ke4AaxG1ERQSyK91DIzJCRpmxLqn21Q9ZbTFjNJNuTUGMyK_E9VdiEx6phY6IizU6EqfdDNhmzFeEZcZHLK8sRzXJ-E1oXFMxGqKK8a4kFdok_Pc?purpose=inline)
+
+[medium.com](https://medium.com/%40babatundesamuel76/smarter-than-the-microscope-how-ai-is-transforming-parasite-diagnostics-00a150c4cdda?utm_source=chatgpt.com)
+
+Conceito de produto — inteligência biomédica multimodal.
+
+**A primeira grande decisão de produto:** devemos desenvolver o Omni Dominus como uma aplicação exclusivamente móvel ou como um ecossistema completo com aplicação, dispositivos externos, microscópio digital, sensores IoT e plataforma laboratorial?
+
+A minha recomendação é o ecossistema completo. É a arquitectura com maior potencial para investigar e integrar métodos reais de detecção de doenças, em vez de tentar fazer o telemóvel executar funções para as quais não possui sensores adequados.
